@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ScaleX — Northeast's Creator-Led Growth Agency</title>
+<meta name="description" content="ScaleX is a creator-led advertising & marketing agency built for the Northeast. Local Voices. Regional Impact.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#100E0B',
+          bone: '#F4EFE6',
+          bonedim: '#E8E1D2',
+          vermillion: '#C43E1F',
+          moss: '#4B5D3A',
+        },
+        fontFamily: {
+          display: ['"Fraunces"', 'serif'],
+          body: ['"Manrope"', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-bone text-ink font-body antialiased">
+
+<!-- ============ CUSTOM CURSOR (desktop only) ============ -->
+<div id="cursor-dot" class="cursor-dot hidden md:block"></div>
+<div id="cursor-ring" class="cursor-ring hidden md:block"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header id="site-nav" class="fixed top-0 left-0 w-full z-50 mix-blend-mode transition-all duration-500">
+  <nav class="flex items-center justify-between px-6 md:px-10 py-5">
+    <a href="#home" class="nav-logo font-display font-semibold text-xl md:text-2xl tracking-tight z-50">
+      Scale<span class="text-vermillion">X</span>
+    </a>
+
+    <ul class="hidden lg:flex items-center gap-9 font-body text-[13px] tracking-[0.12em] uppercase">
+      <li><a href="#home" class="nav-link" data-nav="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+      <li><a href="#services" class="nav-link" data-nav="services">Services</a></li>
+      <li><a href="#creators" class="nav-link" data-nav="creators">Creators</a></li>
+      <li><a href="#network" class="nav-link" data-nav="network">Network</a></li>
+      <li><a href="#work" class="nav-link" data-nav="work">Work</a></li>
+      <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="hidden lg:inline-flex items-center gap-2 border border-ink/70 rounded-full px-5 py-2.5 text-[13px] tracking-[0.08em] uppercase hover:bg-ink hover:text-bone transition-colors duration-300 nav-cta">
+      Work With Us <span aria-hidden="true">→</span>
+    </a>
+
+    <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" class="lg:hidden z-50 relative w-9 h-9 flex flex-col justify-center items-end gap-[6px]">
+      <span class="burger-line w-8 h-[2px] bg-ink block transition-all duration-300"></span>
+      <span class="burger-line w-6 h-[2px] bg-ink block transition-all duration-300"></span>
+      <span class="burger-line w-8 h-[2px] bg-ink block transition-all duration-300"></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="mobile-menu fixed inset-0 bg-ink text-bone flex flex-col justify-center px-8 z-40">
+    <ul class="flex flex-col gap-6 font-display text-4xl">
+      <li><a href="#home" class="mobile-link" data-nav="home">Home</a></li>
+      <li><a href="#about" class="mobile-link" data-nav="about">About</a></li>
+      <li><a href="#services" class="mobile-link" data-nav="services">Services</a></li>
+      <li><a href="#creators" class="mobile-link" data-nav="creators">Creators</a></li>
+      <li><a href="#network" class="mobile-link" data-nav="network">Network</a></li>
+      <li><a href="#work" class="mobile-link" data-nav="work">Work</a></li>
+      <li><a href="#contact" class="mobile-link" data-nav="contact">Contact</a></li>
+    </ul>
+    <div class="mt-12 flex gap-6 text-sm tracking-widest uppercase text-bone/60">
+      <a href="#" class="hover:text-bone">Instagram</a>
+      <a href="#" class="hover:text-bone">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ 01 HERO ============ -->
+<section id="home" class="hero relative min-h-[100svh] flex flex-col justify-end overflow-hidden bg-ink text-bone">
+
+  <!-- HERO IMAGE PLACEHOLDER -->
+  <div class="absolute inset-0 z-0 img-placeholder" data-asset="/assets/hero/hero.jpg">
+    <div class="placeholder-inner">
+      <span class="placeholder-label">IMAGE PLACEHOLDER</span>
+      <span class="placeholder-path">Replace with /assets/hero/hero.jpg</span>
+    </div>
+  </div>
+  <div class="absolute inset-0 z-[1] bg-gradient-to-t from-ink via-ink/70 to-ink/20"></div>
+
+  <!-- floating meta labels -->
+  <div class="absolute top-28 left-6 md:left-10 z-10 font-body text-[11px] tracking-[0.2em] uppercase text-bone/60 float-label" data-float="1">
+    ASSAM / 01
+  </div>
+  <div class="absolute top-28 right-6 md:right-10 z-10 font-body text-[11px] tracking-[0.2em] uppercase text-bone/60 text-right float-label" data-float="2">
+    CREATOR NETWORK
+  </div>
+  <div class="absolute top-1/2 right-6 md:right-10 z-10 font-body text-[11px] tracking-[0.2em] uppercase text-bone/50 text-right float-label hidden md:block" data-float="3">
+    GUWAHATI → NORTHEAST
+  </div>
+
+  <div class="relative z-10 px-6 md:px-10 pb-14 md:pb-20">
+    <p class="reveal-up font-body text-[12px] md:text-sm tracking-[0.25em] uppercase text-vermillion mb-6">
+      Northeast's Creator-Led Growth Agency
+    </p>
+
+    <h1 class="reveal-up font-display leading-[0.95] text-[13vw] md:text-[6.4vw] lg:text-[6vw] font-medium tracking-tight max-w-6xl">
+      We Make Brands Matter.<br>
+      <span class="italic font-normal text-bone/80">From Assam to the Northeast.</span>
+    </h1>
+
+    <div class="reveal-up mt-8 md:mt-10 max-w-xl md:max-w-2xl">
+      <p class="text-lg md:text-xl text-bone/90 font-medium">
+        ScaleX is a creator-led advertising &amp; marketing agency built for the Northeast.
+      </p>
+      <p class="mt-3 text-sm md:text-base text-bone/60 leading-relaxed">
+        We connect brands with creators, communities and culture to create marketing that people actually notice, trust and remember.
+      </p>
+    </div>
+
+    <div class="reveal-up mt-10 flex flex-col md:flex-row md:items-center gap-6 md:gap-10">
+      <div class="flex flex-wrap gap-4">
+        <a href="#contact" class="btn-primary inline-flex items-center gap-2 bg-vermillion text-bone rounded-full px-7 py-3.5 text-sm tracking-wide uppercase font-semibold hover:bg-bone hover:text-ink transition-colors duration-300">
+          Work With Us <span aria-hidden="true">→</span>
+        </a>
+        <a href="#creators" class="btn-secondary inline-flex items-center gap-2 border border-bone/40 rounded-full px-7 py-3.5 text-sm tracking-wide uppercase font-semibold hover:border-bone hover:bg-bone/10 transition-colors duration-300">
+          Explore Our Creators
+        </a>
+      </div>
+
+      <div class="font-body text-[11px] md:text-xs tracking-[0.15em] uppercase text-bone/50 leading-6 border-l border-bone/20 pl-5">
+        Starting from Guwahati.<br>
+        Building across Assam.<br>
+        Growing towards the Northeast.
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-6 right-6 md:right-10 z-10 hidden md:flex flex-col items-center gap-2 text-bone/50">
+    <span class="text-[10px] tracking-[0.2em] uppercase [writing-mode:vertical-rl]">Scroll</span>
+    <span class="scroll-line w-px h-14 bg-bone/30 block"></span>
+  </div>
+</section>
+
+<!-- ============ 02 THE BIG IDEA ============ -->
+<section id="big-idea" class="relative bg-bone px-6 md:px-10 py-28 md:py-40 overflow-hidden">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">02 — The Big Idea</span>
+
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-5xl">
+      The Northeast isn't one market.<br>
+      <span class="italic text-ink/50">Neither should your marketing be.</span>
+    </h2>
+
+    <div class="reveal grid md:grid-cols-2 gap-10 mt-16">
+      <p class="text-lg md:text-xl leading-relaxed text-ink/80">
+        Assam has Guwahati. It has Silchar, Hailakandi, Sribhumi, Jorhat, Dibrugarh, Tinsukia, Tezpur, Barpeta, Dhubri, Kokrajhar and countless emerging markets.
+      </p>
+      <p class="text-lg md:text-xl leading-relaxed text-ink/80">
+        Each place has its own people, culture, language, aspirations and buying behaviour. We understand that. ScaleX helps brands enter these markets through the people who already have their audience's attention.
+      </p>
+    </div>
+
+    <div class="reveal mt-20 md:mt-28 grid md:grid-cols-3 gap-x-8 gap-y-6 font-display text-3xl md:text-5xl font-medium">
+      <div class="border-t border-ink/15 pt-6">Local understanding.</div>
+      <div class="border-t border-ink/15 pt-6 md:pl-8">Creator influence.</div>
+      <div class="border-t border-ink/15 pt-6 md:pl-8">Brand ambition.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 ABOUT ============ -->
+<section id="about" class="relative bg-ink text-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">03 — About ScaleX</span>
+
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-4xl">
+      Built in Assam.<br><span class="italic text-bone/60">Designed for the Northeast.</span>
+    </h2>
+
+    <p class="reveal mt-10 max-w-2xl text-lg text-bone/70 leading-relaxed">
+      ScaleX is an Ad-Agency &amp; Creator-Based Marketing Agency focused on helping brands grow through creators, digital storytelling and regionally relevant marketing.
+    </p>
+
+    <div class="reveal mt-16 md:mt-24">
+      <div class="formula flex flex-wrap items-center gap-x-4 gap-y-3 font-display text-2xl md:text-4xl lg:text-5xl font-medium">
+        <span>Advertising</span><span class="text-vermillion">×</span>
+        <span>Creators</span><span class="text-vermillion">×</span>
+        <span>Content</span><span class="text-vermillion">×</span>
+        <span>Culture</span><span class="text-vermillion">×</span>
+        <span>Digital</span>
+      </div>
+    </div>
+
+    <p class="reveal mt-14 max-w-2xl text-bone/60 text-base leading-relaxed border-l border-vermillion/60 pl-6">
+      Instead of treating the Northeast as one audience, we build campaigns around the communities that actually live here.
+    </p>
+  </div>
+</section>
+
+<!-- ============ 04 SERVICES ============ -->
+<section id="services" class="relative bg-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">04 — Services</span>
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-4xl">
+      From attention to action.
+    </h2>
+
+    <div id="services-grid" class="reveal mt-16 border-t border-ink/15"></div>
+  </div>
+</section>
+
+<!-- ============ 05 CREATOR NETWORK ============ -->
+<section id="creators" class="relative bg-ink text-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">05 — Creator Network</span>
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-4xl">
+      Creators aren't just numbers.<br><span class="italic text-bone/60">They're communities.</span>
+    </h2>
+    <p class="reveal mt-6 max-w-xl text-bone/60 text-base leading-relaxed">
+      Our creator network focuses on creators who can turn products into conversations.
+    </p>
+
+    <!-- category pills -->
+    <div class="reveal mt-10 flex flex-wrap gap-2 text-[11px] tracking-[0.1em] uppercase text-bone/50">
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">Beauty</span>
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">Skincare</span>
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">Fashion</span>
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">Lifestyle</span>
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">Makeup</span>
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">UGC</span>
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">Product Reviews</span>
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">Tutorials</span>
+      <span class="border border-bone/20 rounded-full px-3.5 py-1.5">Aesthetic Content</span>
+    </div>
+
+    <!-- FILTER UI -->
+    <div class="reveal mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="filter-panel">
+      <div>
+        <label class="block text-[11px] tracking-[0.15em] uppercase text-bone/40 mb-2">Location</label>
+        <select id="filter-location" class="filter-select">
+          <option value="all">All Assam</option>
+          <option value="Guwahati">Guwahati</option>
+          <option value="Silchar">Silchar</option>
+          <option value="Hailakandi">Hailakandi</option>
+          <option value="Sribhumi">Sribhumi</option>
+          <option value="Jorhat">Jorhat</option>
+          <option value="Dibrugarh">Dibrugarh</option>
+          <option value="Tinsukia">Tinsukia</option>
+          <option value="Tezpur">Tezpur</option>
+          <option value="Barpeta">Barpeta</option>
+          <option value="Dhubri">Dhubri</option>
+          <option value="Kokrajhar">Kokrajhar</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-[11px] tracking-[0.15em] uppercase text-bone/40 mb-2">Category</label>
+        <select id="filter-category" class="filter-select">
+          <option value="all">All Categories</option>
+          <option value="Beauty">Beauty</option>
+          <option value="Fashion">Fashion</option>
+          <option value="Lifestyle">Lifestyle</option>
+          <option value="Food">Food</option>
+          <option value="Travel">Travel</option>
+          <option value="Technology">Technology</option>
+          <option value="Fitness">Fitness</option>
+          <option value="Education">Education</option>
+          <option value="Finance">Finance</option>
+          <option value="Gaming">Gaming</option>
+          <option value="UGC">UGC</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-[11px] tracking-[0.15em] uppercase text-bone/40 mb-2">Audience</label>
+        <select id="filter-audience" class="filter-select">
+          <option value="all">Any Audience</option>
+          <option value="Gen Z">Gen Z</option>
+          <option value="18–24">18–24</option>
+          <option value="18–34">18–34</option>
+          <option value="Female">Female</option>
+          <option value="Male">Male</option>
+          <option value="Mixed">Mixed</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-[11px] tracking-[0.15em] uppercase text-bone/40 mb-2">Campaign Type</label>
+        <select id="filter-campaign" class="filter-select">
+          <option value="all">Any Campaign</option>
+          <option value="UGC">UGC</option>
+          <option value="Reels">Reels</option>
+          <option value="Reviews">Reviews</option>
+          <option value="Unboxing">Unboxing</option>
+          <option value="Product Launch">Product Launch</option>
+          <option value="Brand Ambassador">Brand Ambassador</option>
+          <option value="Affiliate">Affiliate</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="creators-grid" class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    <p id="creators-empty" class="hidden text-center py-20 text-bone/40 font-display text-2xl italic">
+      No creators found. Try another combination.
+    </p>
+  </div>
+</section>
+
+<!-- ============ 06 ASSAM NETWORK ============ -->
+<section id="network" class="relative bg-bone px-6 md:px-10 py-28 md:py-40 overflow-hidden">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">06 — Assam Network</span>
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-4xl">
+      Starting from one city.
+    </h2>
+
+    <div class="reveal mt-10 inline-flex items-center gap-4 border border-ink/20 rounded-full pl-2 pr-6 py-2">
+      <span class="w-9 h-9 rounded-full bg-vermillion text-bone flex items-center justify-center font-display text-sm">01</span>
+      <span class="font-display text-lg md:text-xl">GUWAHATI <span class="text-ink/40 italic text-base">— Our operational hub</span></span>
+    </div>
+
+    <div class="reveal mt-16">
+      <svg id="network-svg" viewBox="0 0 1000 520" class="w-full h-auto" role="img" aria-label="Stylised network map of ScaleX cities across Assam"></svg>
+    </div>
+
+    <!-- Northeast expansion -->
+    <div class="reveal mt-20 md:mt-28 border-t border-ink/15 pt-14">
+      <span class="font-body text-[11px] tracking-[0.25em] uppercase text-ink/40">Northeast India</span>
+      <div class="mt-6 flex flex-wrap gap-x-8 gap-y-4 font-display text-2xl md:text-4xl text-ink/30">
+        <span>Meghalaya</span>
+        <span>Manipur</span>
+        <span>Tripura</span>
+        <span>Mizoram</span>
+        <span>Arunachal Pradesh</span>
+      </div>
+      <p class="mt-8 inline-block text-[11px] tracking-[0.2em] uppercase text-vermillion border border-vermillion/40 rounded-full px-4 py-2">
+        Northeast Expansion: Coming Soon
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 FOR BRANDS ============ -->
+<section id="for-brands" class="relative bg-ink text-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16">
+    <div>
+      <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">07 — For Brands</span>
+      <h2 class="reveal font-display text-[9vw] md:text-5xl leading-[1.05] mt-6">
+        Your audience is already here.<br><span class="italic text-bone/60">You just need the right way to reach them.</span>
+      </h2>
+      <p class="reveal mt-8 text-bone/60 leading-relaxed max-w-md">
+        Whether you're a startup launching its first product, an established brand entering Assam, or a local business trying to dominate its city, ScaleX builds campaigns around your objective.
+      </p>
+
+      <div id="brand-panel" class="reveal mt-10 border border-bone/15 rounded-2xl p-6 min-h-[110px] flex items-center">
+        <p class="text-bone/50 text-sm">Select an objective to see how ScaleX approaches it →</p>
+      </div>
+    </div>
+
+    <div id="objective-cards" class="reveal grid sm:grid-cols-2 gap-3 content-start"></div>
+  </div>
+</section>
+
+<!-- ============ 08 FOR CREATORS ============ -->
+<section id="for-creators" class="relative bg-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+    <div>
+      <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">08 — For Creators</span>
+      <h2 class="reveal font-display text-[9vw] md:text-5xl leading-[1.05] mt-6">
+        Your influence deserves infrastructure.
+      </h2>
+      <p class="reveal mt-6 font-display italic text-xl text-ink/60">You create. We help you scale.</p>
+      <a href="#contact" class="reveal mt-10 inline-flex items-center gap-2 bg-ink text-bone rounded-full px-7 py-3.5 text-sm tracking-wide uppercase font-semibold hover:bg-vermillion transition-colors duration-300">
+        Join ScaleX Creators <span aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <ul class="reveal grid sm:grid-cols-2 gap-x-8 gap-y-5 font-display text-lg md:text-xl">
+      <li class="border-t border-ink/15 pt-4">Brand collaborations</li>
+      <li class="border-t border-ink/15 pt-4">UGC opportunities</li>
+      <li class="border-t border-ink/15 pt-4">Sponsored campaigns</li>
+      <li class="border-t border-ink/15 pt-4">Product reviews</li>
+      <li class="border-t border-ink/15 pt-4">Affiliate opportunities</li>
+      <li class="border-t border-ink/15 pt-4">Creator campaigns</li>
+      <li class="border-t border-ink/15 pt-4 sm:col-span-2">Long-term brand partnerships</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 09 CAMPAIGN FLOW ============ -->
+<section id="campaign-flow" class="relative bg-ink text-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">09 — Campaign Flow</span>
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-4xl">
+      From brief to buzz.
+    </h2>
+
+    <div id="flow-timeline" class="reveal mt-16 overflow-x-auto no-scrollbar">
+      <div class="flex gap-6 min-w-max pb-4"></div>
+    </div>
+
+    <div class="reveal mt-20 font-display text-2xl md:text-3xl leading-relaxed text-bone/60 italic max-w-2xl">
+      No random influencer lists.<br>
+      No copy-paste campaigns.<br>
+      <span class="text-bone not-italic">Just a smarter creator ecosystem.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 BRAND LOGO SLIDER ============ -->
+<section id="brands-in-conversation" class="relative bg-bone py-24 md:py-32 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">Brands In The Conversation</span>
+    <h2 class="reveal font-display text-4xl md:text-5xl mt-4">Brands in the conversation.</h2>
+  </div>
+
+  <div class="marquee mt-14 border-y border-ink/15 py-8">
+    <div class="marquee-track" id="marquee-track"></div>
+  </div>
+</section>
+
+<!-- ============ 11 PORTFOLIO / WORK ============ -->
+<section id="work" class="relative bg-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">11 — Work</span>
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-4xl">
+      Work that speaks for itself.
+    </h2>
+
+    <div id="work-grid" class="reveal mt-16 grid md:grid-cols-2 gap-6"></div>
+  </div>
+</section>
+
+<!-- ============ 12 TEAM ============ -->
+<section id="team" class="relative bg-ink text-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">12 — Team</span>
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-4xl">
+      One team.<br><span class="italic text-bone/60">Multiple capabilities.</span>
+    </h2>
+
+    <div id="team-grid" class="reveal mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </div>
+</section>
+
+<!-- ============ 13 PHILOSOPHY ============ -->
+<section id="philosophy" class="relative bg-bone px-6 md:px-10 py-32 md:py-48">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="reveal font-display text-[13vw] md:text-7xl leading-[1.02]">
+      Think global.<br><span class="italic">Speak local.</span>
+    </h2>
+
+    <p class="reveal mt-14 text-lg md:text-xl text-ink/60 leading-relaxed max-w-2xl mx-auto">
+      We believe the next generation of brands won't win simply by spending more. They'll win by becoming more relevant.
+    </p>
+
+    <div class="reveal mt-16 grid grid-cols-2 gap-x-6 gap-y-10 max-w-2xl mx-auto text-left">
+      <p class="font-display text-xl md:text-2xl">Brands get reach.</p>
+      <p class="font-display text-xl md:text-2xl">Creators get opportunity.</p>
+      <p class="font-display text-xl md:text-2xl">Audiences get better content.</p>
+      <p class="font-display text-xl md:text-2xl">Local markets get recognised.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14 FUTURE VISION ============ -->
+<section id="future-vision" class="relative bg-ink text-bone px-6 md:px-10 py-28 md:py-40 overflow-hidden">
+  <div class="max-w-7xl mx-auto">
+    <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">14 — Future Vision</span>
+    <h2 class="reveal font-display text-[10vw] md:text-6xl lg:text-7xl leading-[1.02] mt-6 max-w-4xl">
+      Assam is the beginning.
+    </h2>
+
+    <div class="reveal mt-16 space-y-10">
+      <div>
+        <span class="text-[11px] tracking-[0.25em] uppercase text-bone/40">Assam</span>
+        <p class="font-display text-lg md:text-2xl text-bone/70 mt-3 leading-relaxed">
+          Guwahati → Silchar → Hailakandi → Sribhumi → Jorhat → Dibrugarh → Tinsukia → Tezpur → Barpeta → Dhubri → Kokrajhar → …
+        </p>
+      </div>
+      <div class="text-vermillion text-2xl">↓</div>
+      <div>
+        <span class="text-[11px] tracking-[0.25em] uppercase text-bone/40">Northeast India</span>
+        <p class="font-display text-lg md:text-2xl text-bone/70 mt-3">
+          Meghalaya, Manipur, Tripura, Mizoram, Arunachal Pradesh
+        </p>
+      </div>
+      <div class="text-vermillion text-2xl">↓</div>
+      <div>
+        <span class="text-[11px] tracking-[0.25em] uppercase text-bone/40">India</span>
+      </div>
+    </div>
+
+    <div class="reveal mt-20 font-display italic text-2xl md:text-4xl leading-snug max-w-3xl text-bone/90">
+      From one state to an entire region.<br>
+      From creators to communities.<br>
+      From campaigns to culture.<br>
+      <span class="not-italic text-bone">This is ScaleX.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 15 CONTACT ============ -->
+<section id="contact" class="relative bg-bone px-6 md:px-10 py-28 md:py-40">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16">
+    <div>
+      <span class="reveal font-body text-[11px] tracking-[0.25em] uppercase text-vermillion">15 — Contact</span>
+      <h2 class="reveal font-display text-[9vw] md:text-6xl leading-[1.02] mt-6">
+        Have a brand?<br><span class="italic text-ink/50">Let's build something people remember.</span>
+      </h2>
+      <p class="reveal mt-8 text-ink/60 max-w-md">Tell us about your brand, campaign or idea.</p>
+
+      <div class="reveal mt-14 flex gap-6 text-sm tracking-widest uppercase text-ink/40">
+        <a href="#" class="hover:text-ink transition-colors">Instagram</a>
+        <a href="#" class="hover:text-ink transition-colors">LinkedIn</a>
+        <a href="#" class="hover:text-ink transition-colors">WhatsApp</a>
+        <a href="#" class="hover:text-ink transition-colors">Facebook</a>
+      </div>
+    </div>
+
+    <form id="contact-form" class="reveal space-y-6" novalidate>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label for="cf-name" class="form-label">Name</label>
+          <input id="cf-name" name="name" type="text" required class="form-input" placeholder="Your name">
+        </div>
+        <div>
+          <label for="cf-company" class="form-label">Company</label>
+          <input id="cf-company" name="company" type="text" class="form-input" placeholder="Brand / company">
+        </div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label for="cf-email" class="form-label">Email</label>
+          <input id="cf-email" name="email" type="email" required class="form-input" placeholder="you@brand.com">
+        </div>
+        <div>
+          <label for="cf-phone" class="form-label">Phone</label>
+          <input id="cf-phone" name="phone" type="tel" class="form-input" placeholder="+91">
+        </div>
+      </div>
+      <div>
+        <label for="cf-need" class="form-label">What are you looking for?</label>
+        <select id="cf-need" name="need" class="form-input">
+          <option>Creator Campaign</option>
+          <option>UGC</option>
+          <option>Social Media Marketing</option>
+          <option>Advertising</option>
+          <option>Product Launch</option>
+          <option>Regional Marketing</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-ink text-bone rounded-full px-8 py-4 text-sm tracking-wide uppercase font-semibold hover:bg-vermillion transition-colors duration-300">
+        Start a Conversation <span aria-hidden="true">→</span>
+      </button>
+      <p id="form-success" class="hidden text-sm text-moss">Thanks — we'll be in touch shortly.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="relative bg-ink text-bone px-6 md:px-10 pt-20 pb-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-10 border-b border-bone/15 pb-14">
+      <div>
+        <span class="font-display font-semibold text-3xl">Scale<span class="text-vermillion">X</span></span>
+        <p class="mt-3 text-bone/50 text-sm tracking-wide uppercase">Northeast's Creator-Led Growth Agency</p>
+      </div>
+      <ul class="flex flex-wrap gap-x-8 gap-y-3 text-sm tracking-widest uppercase text-bone/60">
+        <li><a href="#home" class="hover:text-bone">Home</a></li>
+        <li><a href="#about" class="hover:text-bone">About</a></li>
+        <li><a href="#services" class="hover:text-bone">Services</a></li>
+        <li><a href="#creators" class="hover:text-bone">Creators</a></li>
+        <li><a href="#network" class="hover:text-bone">Network</a></li>
+        <li><a href="#work" class="hover:text-bone">Work</a></li>
+        <li><a href="#contact" class="hover:text-bone">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pt-8 text-xs text-bone/40 tracking-wide">
+      <p>© 2026 ScaleX. All rights reserved.</p>
+      <p class="italic font-display text-sm text-bone/60">Made in Assam. Built for the Northeast.</p>
+      <div class="flex gap-5 uppercase">
+        <a href="#" class="hover:text-bone">Instagram</a>
+        <a href="#" class="hover:text-bone">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
